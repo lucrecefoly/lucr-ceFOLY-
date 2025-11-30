@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5f5f5;
+color: #333;
+}
+header {
+background: #111;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav {
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 10px;
+background: #222;
+}
+nav a {
+color: white;
+text-decoration: none;
+font-size: 18px;
+}
+section {
+padding: 40px 20px;
+max-width: 900px;
+margin: auto;
+}
+.projects {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+.card {
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+footer {
+    text-align: center;
+padding: 20px;
+background: #111;
+color: white;
+margin-top: 40px;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Portfolio de FOLY Lucrèce</h1>
+<p>Développeur Web Front-End | HTML • CSS • JavaScript</p>
+</header>
+
+
+<nav>
+<a href="#about">À propos</a>
+<a href="#projects">Projets</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<section id="about">
+  <div class="about-container">
+    <img src="image/513911116_122111082014917616_2153930535332038858_n.jpg" 
+    alt="Photo de FOLY Lucrèce" class="img">
+    <div>
+      <h2>À propos de moi</h2>
+      <p>Je m'appelle <strong>FOLY Lucrèce</strong>. Je suis développeuse web débutante et je maîtrise
+      le HTML, le CSS et le JavaScript.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+<h2>Compétences</h2>
+<ul>
+<li>HTML — très bon niveau</li>
+<li>CSS — mise en page, responsive, design</li>
+<li>JavaScript — interactions, DOM, mini‑projets</li>
+</ul>
+</section>
+
+
+<section id="projects">
+<h2>Mes projets</h2>
+<div class="projects">
+<div class="card">
+<h3>Site Vitrine Boutique</h3>
+<p>Un site simple et moderne pour présenter une boutique locale avec un menu responsive et un design propre.</p>
+</div>
+<div class="card">
+<h3>Application To‑Do List</h3>
+<p>Application JavaScript permettant d’ajouter, supprimer et sauvegarder des tâches.</p>
+</div>
+<div class="card">
+<h3>Menu Responsive Professionnel</h3>
+<p>Un menu mobile moderne avec ouverture/fermeture animée et design responsive.</p>
+</div>
+</div>
+</section>
+
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email : folylucrece@outlook.fr</p>
+</section>
+
+
+<footer>
+<p>© 2025 - Mon Portfolio</p>
+</footer>
+</body>
+</html>
